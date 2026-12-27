@@ -1,6 +1,6 @@
 
 
-大约过段时间继续建设pwcn，到时候把自己的 wiki 结构做出来给它用。不过现在想要贡献条目的话依旧很欢迎捏。
+我要做做更好玩的 PWCN！
 
 <!--
 **maninlin/ManinLin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
